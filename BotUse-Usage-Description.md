@@ -26,3 +26,7 @@ The following things are not implemented in BotUse yet:
 5. Not support normal groups (non-supergroups)
 
 Additionally, receiving or sending private messages will never be implemented, as it is not conform to the original design intent of this feature.
+
+## Only for bot feature
+
+When you switched to a bot, right click the message send button and there will be an new option to disable sharing of your message.
