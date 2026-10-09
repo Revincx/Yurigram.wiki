@@ -29,4 +29,4 @@ Additionally, receiving or sending private messages will never be implemented, a
 
 ## Only for bot feature
 
-When you switched to a bot, right click the message send button and there will be an new option to disable sharing of your message.
+When you switched to a bot, right click the message send button and there will be a new toggle option to disable sharing of your message.
