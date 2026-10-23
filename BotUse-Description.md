@@ -12,7 +12,7 @@ Note that adding a bot in BotUse **will not disturb** a running bot instance whi
 
 There are two shortcuts to switch to a bot identity in channels or groups:
 
-1. Click the send-as-chat buton with Alt pressed.
+1. Click the send-as-chat button with Alt pressed.
 2. Use the combined shortcut Ctrl+Shift+B.
 
 ## Not implemented yet
